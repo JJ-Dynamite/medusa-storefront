@@ -1,0 +1,18 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "env": {
+    "NEXT_PUBLIC_MEDUSA_BACKEND_URL": "https://your-medusa-backend.vercel.app",
+    "NEXT_PUBLIC_BASE_URL": "https://your-vercel-domain.vercel.app",
+    "NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY": "pk_test_your_publishable_key",
+    "NEXT_PUBLIC_DEFAULT_REGION": "us",
+    "REVALIDATE_SECRET": "your-revalidate-secret"
+  },
+  "functions": {
+    "src/app/**/*.tsx": {
+      "maxDuration": 30
+    }
+  }
+}
